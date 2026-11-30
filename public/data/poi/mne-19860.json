@@ -3,7 +3,7 @@
   "lat": 39.200532,
   "lng": 140.412438,
   "radiusM": 10000,
-  "generatedAt": "2026-11-16T00:31:59Z",
+  "generatedAt": "2026-11-30T01:13:34Z",
   "pois": [
     {
       "id": "osm:node/1285579959",
@@ -49,13 +49,13 @@
         "food_other"
       ],
       "name": "レストラン びいどろ",
-      "lat": 39.1757006,
-      "lng": 140.4716439,
+      "lat": 39.1757349,
+      "lng": 140.4716855,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 5802,
+      "distanceM": 5803,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/5199447462"
     },
@@ -67,8 +67,8 @@
         "food_other"
       ],
       "name": "精養軒",
-      "lat": 39.1755459,
-      "lng": 140.4719239,
+      "lat": 39.1755802,
+      "lng": 140.471946,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
@@ -76,24 +76,6 @@
       "distanceM": 5831,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/5199447461"
-    },
-    {
-      "id": "osm:node/5199447458",
-      "category": "food",
-      "subcategory": "food_other",
-      "subcategories": [
-        "food_other"
-      ],
-      "name": "ほっかほっか亭 湯沢両神店",
-      "lat": 39.1734522,
-      "lng": 140.4770461,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 6330,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/5199447458"
     },
     {
       "id": "osm:node/5199447457",
@@ -418,6 +400,24 @@
       "distanceM": 7491,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/5199457626"
+    },
+    {
+      "id": "osm:node/5201433822",
+      "category": "food",
+      "subcategory": "sushi",
+      "subcategories": [
+        "sushi"
+      ],
+      "name": "寿司浜銀",
+      "lat": 39.1680673,
+      "lng": 140.4889271,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7516,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/5201433822"
     },
     {
       "id": "osm:node/5199473621",

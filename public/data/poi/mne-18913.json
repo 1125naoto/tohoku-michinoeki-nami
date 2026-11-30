@@ -3,7 +3,7 @@
   "lat": 40.784406,
   "lng": 140.322251,
   "radiusM": 10000,
-  "generatedAt": "2026-11-22T23:32:07Z",
+  "generatedAt": "2026-11-29T23:53:56Z",
   "pois": [
     {
       "id": "osm:way/673746026",
@@ -70,9 +70,9 @@
       "name": "つがる地球村・オートキャンプサイト",
       "lat": 40.7693597,
       "lng": 140.3360841,
-      "address": "青森県つがる市",
+      "address": null,
       "openingHoursRaw": null,
-      "phone": "0173-26-2855",
+      "phone": null,
       "website": null,
       "distanceM": 2039,
       "source": "overpass",
@@ -479,6 +479,24 @@
       "sourceUrl": "https://www.openstreetmap.org/way/683894931"
     },
     {
+      "id": "osm:node/14425785977",
+      "category": "tourism",
+      "subcategory": "koen",
+      "subcategories": [
+        "koen"
+      ],
+      "name": "笹舘農村公園",
+      "lat": 40.7393257,
+      "lng": 140.392565,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7759,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14425785977"
+    },
+    {
       "id": "osm:node/9961088730",
       "category": "tourism",
       "subcategory": "meisho",
@@ -513,24 +531,6 @@
       "distanceM": 8192,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/10776078786"
-    },
-    {
-      "id": "osm:node/14284414835",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "タノナガノヤドッコ キャンプサイト",
-      "lat": 40.8513972,
-      "lng": 140.3629348,
-      "address": "青森県つがる市",
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 8198,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/14284414835"
     },
     {
       "id": "osm:node/10776078782",

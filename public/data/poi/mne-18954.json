@@ -3,7 +3,7 @@
   "lat": 39.6390181,
   "lng": 141.9698939,
   "radiusM": 10000,
-  "generatedAt": "2026-11-23T00:08:29Z",
+  "generatedAt": "2026-11-30T00:21:50Z",
   "pois": [
     {
       "id": "osm:node/7757109402",
@@ -76,6 +76,24 @@
       "distanceM": 1223,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/679012849"
+    },
+    {
+      "id": "osm:way/760171929",
+      "category": "tourism",
+      "subcategory": "koen",
+      "subcategories": [
+        "koen"
+      ],
+      "name": null,
+      "lat": 39.646935,
+      "lng": 141.9597705,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 1235,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/way/760171929"
     },
     {
       "id": "osm:way/238734179",
@@ -526,24 +544,6 @@
       "distanceM": 2018,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/104773589"
-    },
-    {
-      "id": "osm:node/6370174235",
-      "category": "food",
-      "subcategory": "cafe",
-      "subcategories": [
-        "cafe"
-      ],
-      "name": "駅前cafe",
-      "lat": 39.6406555,
-      "lng": 141.9461985,
-      "address": null,
-      "openingHoursRaw": "06:00+",
-      "phone": null,
-      "website": null,
-      "distanceM": 2037,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/6370174235"
     }
   ]
 }

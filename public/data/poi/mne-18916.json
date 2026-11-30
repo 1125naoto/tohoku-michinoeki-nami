@@ -3,7 +3,7 @@
   "lat": 40.6336189,
   "lng": 140.577686,
   "radiusM": 10000,
-  "generatedAt": "2026-10-04T21:13:40Z",
+  "generatedAt": "2026-11-29T23:58:29Z",
   "pois": [
     {
       "id": "osm:node/2988817343",
@@ -366,6 +366,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/2988769942"
     },
     {
+      "id": "osm:node/4712490083",
+      "category": "food",
+      "subcategory": "sweets",
+      "subcategories": [
+        "sweets"
+      ],
+      "name": "ももさわ",
+      "lat": 40.5869352,
+      "lng": 140.5631735,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 5334,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/4712490083"
+    },
+    {
       "id": "osm:node/4710747215",
       "category": "food",
       "subcategory": "ramen",
@@ -526,24 +544,6 @@
       "distanceM": 7670,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4239679799"
-    },
-    {
-      "id": "osm:node/4239683796",
-      "category": "food",
-      "subcategory": "food_other",
-      "subcategories": [
-        "food_other"
-      ],
-      "name": "藤陣",
-      "lat": 40.6008907,
-      "lng": 140.4973131,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7698,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/4239683796"
     }
   ]
 }

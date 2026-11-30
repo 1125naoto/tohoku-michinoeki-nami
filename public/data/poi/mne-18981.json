@@ -3,7 +3,7 @@
   "lat": 39.0651389,
   "lng": 140.460393,
   "radiusM": 10000,
-  "generatedAt": "2026-11-16T00:33:53Z",
+  "generatedAt": "2026-11-30T01:15:15Z",
   "pois": [
     {
       "id": "osm:node/5619670460",
@@ -94,24 +94,6 @@
       "distanceM": 561,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/9072944217"
-    },
-    {
-      "id": "osm:node/14286234789",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "東山森林公園",
-      "lat": 39.0636944,
-      "lng": 140.4523603,
-      "address": "秋田県湯沢市",
-      "openingHoursRaw": null,
-      "phone": "0183-52-4127",
-      "website": null,
-      "distanceM": 712,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/14286234789"
     },
     {
       "id": "osm:node/9072944181",
@@ -312,6 +294,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/14356166265"
     },
     {
+      "id": "osm:node/14426016814",
+      "category": "food",
+      "subcategory": "fastfood",
+      "subcategories": [
+        "fastfood"
+      ],
+      "name": "TAKAIWA",
+      "lat": 39.0844821,
+      "lng": 140.4710477,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 2339,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14426016814"
+    },
+    {
       "id": "osm:node/14295442680",
       "category": "tourism",
       "subcategory": "jinja_tera",
@@ -409,13 +409,13 @@
         "ramen"
       ],
       "name": "ラーメンプレコ",
-      "lat": 39.0999871,
-      "lng": 140.4793059,
+      "lat": 39.0999608,
+      "lng": 140.4792273,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 4205,
+      "distanceM": 4199,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/715565894"
     },

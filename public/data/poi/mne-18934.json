@@ -3,7 +3,7 @@
   "lat": 39.737554,
   "lng": 141.971987,
   "radiusM": 10000,
-  "generatedAt": "2026-11-23T00:04:58Z",
+  "generatedAt": "2026-11-30T00:19:07Z",
   "pois": [
     {
       "id": "osm:node/9827331360",
@@ -13,8 +13,8 @@
         "food_other"
       ],
       "name": "まつばや餅店",
-      "lat": 39.7378845,
-      "lng": 141.9720102,
+      "lat": 39.7378897,
+      "lng": 141.9719921,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
@@ -204,24 +204,6 @@
       "sourceUrl": "https://www.openstreetmap.org/way/788176884"
     },
     {
-      "id": "osm:node/1264519219",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "県立宮古北高等学校",
-      "lat": 39.7300413,
-      "lng": 141.9513028,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 1956,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/1264519219"
-    },
-    {
       "id": "osm:way/113653604",
       "category": "tourism",
       "subcategory": "camp",
@@ -274,42 +256,6 @@
       "distanceM": 2413,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/12977758337"
-    },
-    {
-      "id": "osm:node/1264519740",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "神田地区集会施設",
-      "lat": 39.7339195,
-      "lng": 141.9427825,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 2530,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/1264519740"
-    },
-    {
-      "id": "osm:way/117020338",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": null,
-      "lat": 39.733854,
-      "lng": 141.9425276,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 2552,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/117020338"
     },
     {
       "id": "osm:way/113653527",
@@ -544,6 +490,60 @@
       "distanceM": 6741,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/7645740087"
+    },
+    {
+      "id": "osm:node/11171936814",
+      "category": "tourism",
+      "subcategory": "koen",
+      "subcategories": [
+        "koen"
+      ],
+      "name": "Miyakoshi Sakiyamakaizukajomonnomori Park 宮古市崎山貝塚縄文の森公園",
+      "lat": 39.6746215,
+      "lng": 141.9612927,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7057,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/11171936814"
+    },
+    {
+      "id": "osm:node/11169447940",
+      "category": "tourism",
+      "subcategory": "hakubutsukan",
+      "subcategories": [
+        "hakubutsukan"
+      ],
+      "name": "Sakiyama Shell Mound Jomon-no-mori Museum 崎山貝塚縄文の森ミュージアム",
+      "lat": 39.6742106,
+      "lng": 141.9597396,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7121,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/11169447940"
+    },
+    {
+      "id": "osm:way/1049347431",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": null,
+      "lat": 39.6710406,
+      "lng": 141.9885284,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7530,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/way/1049347431"
     }
   ]
 }

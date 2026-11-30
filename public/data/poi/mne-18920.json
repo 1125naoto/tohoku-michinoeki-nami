@@ -3,7 +3,7 @@
   "lat": 40.7854137,
   "lng": 141.3638954,
   "radiusM": 10000,
-  "generatedAt": "2026-10-11T21:39:35Z",
+  "generatedAt": "2026-11-29T23:53:19Z",
   "pois": [
     {
       "id": "osm:way/245399092",
@@ -259,6 +259,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/5421749883"
     },
     {
+      "id": "osm:node/14361893507",
+      "category": "food",
+      "subcategory": "cafe",
+      "subcategories": [
+        "cafe"
+      ],
+      "name": "Touch & Go",
+      "lat": 40.7288491,
+      "lng": 141.368844,
+      "address": "1953",
+      "openingHoursRaw": "Mo-Fr 06:00-18:00; Sa 08:00-14:00",
+      "phone": null,
+      "website": "https://35fss.com/touch-go/",
+      "distanceM": 6304,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14361893507"
+    },
+    {
       "id": "osm:way/941323844",
       "category": "onsen",
       "subcategory": "kyukei",
@@ -356,13 +374,13 @@
         "keishou"
       ],
       "name": null,
-      "lat": 40.7271685,
+      "lat": 40.7272299,
       "lng": 141.3544351,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 6525,
+      "distanceM": 6519,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/849662277"
     },
@@ -457,6 +475,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/8717557281"
     },
     {
+      "id": "osm:way/677235118",
+      "category": "food",
+      "subcategory": "food_other",
+      "subcategories": [
+        "food_other"
+      ],
+      "name": "Building 1464 - Lakeview Grille",
+      "lat": 40.7240813,
+      "lng": 141.353978,
+      "address": "1464",
+      "openingHoursRaw": "Mo-Su 10:30-14:00; Mo[3] off",
+      "phone": "0176-77-8255",
+      "website": "https://35fss.com/lakeview-grille/",
+      "distanceM": 6871,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/way/677235118"
+    },
+    {
       "id": "osm:way/941323838",
       "category": "onsen",
       "subcategory": "kyukei",
@@ -473,24 +509,6 @@
       "distanceM": 6872,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/941323838"
-    },
-    {
-      "id": "osm:way/677235118",
-      "category": "food",
-      "subcategory": "shokudo",
-      "subcategories": [
-        "shokudo"
-      ],
-      "name": "Lakeview Grille",
-      "lat": 40.72406,
-      "lng": 141.353972,
-      "address": null,
-      "openingHoursRaw": "Mo-Sa 10:30-14:00",
-      "phone": null,
-      "website": "https://35fss.com/lakeviewgrille/",
-      "distanceM": 6873,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/677235118"
     },
     {
       "id": "osm:node/12084212997",
@@ -527,24 +545,6 @@
       "distanceM": 7084,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/705779575"
-    },
-    {
-      "id": "osm:way/954765447",
-      "category": "tourism",
-      "subcategory": "koen",
-      "subcategories": [
-        "koen"
-      ],
-      "name": "Camp Falcon",
-      "lat": 40.718839,
-      "lng": 141.3523519,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7466,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/954765447"
     }
   ]
 }

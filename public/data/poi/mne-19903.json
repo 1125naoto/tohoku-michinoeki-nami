@@ -3,7 +3,7 @@
   "lat": 37.766524,
   "lng": 140.58845,
   "radiusM": 10000,
-  "generatedAt": "2026-11-23T01:49:24Z",
+  "generatedAt": "2026-11-30T01:36:13Z",
   "pois": [
     {
       "id": "osm:node/14242979513",
@@ -76,42 +76,6 @@
       "distanceM": 2409,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/14231580406"
-    },
-    {
-      "id": "osm:node/14286371232",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "月舘オートキャンプベースSAKURA",
-      "lat": 37.7407351,
-      "lng": 140.6104428,
-      "address": "福島県伊達市",
-      "openingHoursRaw": null,
-      "phone": "03-4361-7918",
-      "website": "https://sakura-camp.com/",
-      "distanceM": 3459,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/14286371232"
-    },
-    {
-      "id": "osm:node/14286371233",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "月見舘森林公園キャンプ場",
-      "lat": 37.7360593,
-      "lng": 140.6098068,
-      "address": "福島県伊達市",
-      "openingHoursRaw": null,
-      "phone": "024-572-2111",
-      "website": null,
-      "distanceM": 3873,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/14286371233"
     },
     {
       "id": "osm:node/4336255841",
@@ -220,24 +184,6 @@
       "distanceM": 5318,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/14262539392"
-    },
-    {
-      "id": "osm:node/14286275036",
-      "category": "tourism",
-      "subcategory": "camp",
-      "subcategories": [
-        "camp"
-      ],
-      "name": "赤坂の里森林公園",
-      "lat": 37.8154259,
-      "lng": 140.6002939,
-      "address": "福島県伊達市",
-      "openingHoursRaw": null,
-      "phone": "024-575-3566",
-      "website": null,
-      "distanceM": 5536,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/14286275036"
     },
     {
       "id": "osm:node/13703106518",
@@ -465,7 +411,7 @@
       "name": "霊山湧水の里キャンプ場",
       "lat": 37.7837855,
       "lng": 140.6703834,
-      "address": "福島県伊達市",
+      "address": null,
       "openingHoursRaw": "Apr 25-Nov 15",
       "phone": null,
       "website": null,
@@ -544,6 +490,60 @@
       "distanceM": 8187,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/14205557842"
+    },
+    {
+      "id": "osm:node/14205558156",
+      "category": "tourism",
+      "subcategory": "tenbo",
+      "subcategories": [
+        "tenbo"
+      ],
+      "name": null,
+      "lat": 37.7624667,
+      "lng": 140.4940389,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 8311,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14205558156"
+    },
+    {
+      "id": "osm:node/14205558028",
+      "category": "onsen",
+      "subcategory": "kyukei",
+      "subcategories": [
+        "kyukei"
+      ],
+      "name": null,
+      "lat": 37.7620971,
+      "lng": 140.4938031,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 8334,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14205558028"
+    },
+    {
+      "id": "osm:node/6591106736",
+      "category": "tourism",
+      "subcategory": "jinja_tera",
+      "subcategories": [
+        "jinja_tera"
+      ],
+      "name": null,
+      "lat": 37.7769564,
+      "lng": 140.6824207,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 8341,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/6591106736"
     }
   ]
 }
