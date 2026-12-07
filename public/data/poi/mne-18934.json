@@ -3,7 +3,7 @@
   "lat": 39.737554,
   "lng": 141.971987,
   "radiusM": 10000,
-  "generatedAt": "2026-11-30T00:19:07Z",
+  "generatedAt": "2026-12-07T00:10:32Z",
   "pois": [
     {
       "id": "osm:node/9827331360",
@@ -58,6 +58,24 @@
       "distanceM": 190,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/788176940"
+    },
+    {
+      "id": "osm:way/1583113280",
+      "category": "tourism",
+      "subcategory": "hakubutsukan",
+      "subcategories": [
+        "hakubutsukan"
+      ],
+      "name": "宮古市災害資料伝承館",
+      "lat": 39.736819,
+      "lng": 141.969263,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": "https://385-densho.jp/",
+      "distanceM": 247,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/way/1583113280"
     },
     {
       "id": "osm:way/788176881",
@@ -526,24 +544,6 @@
       "distanceM": 7121,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/11169447940"
-    },
-    {
-      "id": "osm:way/1049347431",
-      "category": "tourism",
-      "subcategory": "keishou",
-      "subcategories": [
-        "keishou"
-      ],
-      "name": null,
-      "lat": 39.6710406,
-      "lng": 141.9885284,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7530,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/1049347431"
     }
   ]
 }

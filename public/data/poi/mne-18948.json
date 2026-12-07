@@ -3,7 +3,7 @@
   "lat": 39.706412,
   "lng": 140.874886,
   "radiusM": 10000,
-  "generatedAt": "2026-11-30T00:19:22Z",
+  "generatedAt": "2026-12-07T00:11:29Z",
   "pois": [
     {
       "id": "osm:node/6534898934",
@@ -40,6 +40,24 @@
       "distanceM": 1809,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/1210240590"
+    },
+    {
+      "id": "osm:node/14453637951",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "大平山",
+      "lat": 39.7245152,
+      "lng": 140.8449644,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 3256,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14453637951"
     },
     {
       "id": "osm:node/7438418468",
@@ -242,6 +260,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/7438440585"
     },
     {
+      "id": "osm:node/14453577693",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "丸森",
+      "lat": 39.7776266,
+      "lng": 140.8732363,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7920,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14453577693"
+    },
+    {
       "id": "osm:node/2964282259",
       "category": "tourism",
       "subcategory": "keishou",
@@ -276,24 +312,6 @@
       "distanceM": 8151,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/5302840690"
-    },
-    {
-      "id": "osm:way/292872730",
-      "category": "onsen",
-      "subcategory": "kyukei",
-      "subcategories": [
-        "kyukei"
-      ],
-      "name": "駒ヶ岳避難小屋",
-      "lat": 39.758367,
-      "lng": 140.802062,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 8494,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/292872730"
     },
     {
       "id": "osm:node/2964282260",
@@ -528,24 +546,6 @@
       "distanceM": 9265,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/7111911283"
-    },
-    {
-      "id": "osm:node/7299194472",
-      "category": "tourism",
-      "subcategory": "keishou",
-      "subcategories": [
-        "keishou"
-      ],
-      "name": "三角山",
-      "lat": 39.790138,
-      "lng": 140.8669781,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 9334,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/7299194472"
     }
   ]
 }

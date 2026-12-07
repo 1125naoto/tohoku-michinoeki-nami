@@ -3,7 +3,7 @@
   "lat": 40.784406,
   "lng": 140.322251,
   "radiusM": 10000,
-  "generatedAt": "2026-11-29T23:53:56Z",
+  "generatedAt": "2026-12-07T00:01:11Z",
   "pois": [
     {
       "id": "osm:way/673746026",
@@ -32,13 +32,13 @@
         "meisho"
       ],
       "name": "森田歴史民俗資料館",
-      "lat": 40.7777503,
-      "lng": 140.3394411,
+      "lat": 40.7779136,
+      "lng": 140.3394226,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 1626,
+      "distanceM": 1616,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/9961089131"
     },
@@ -479,6 +479,24 @@
       "sourceUrl": "https://www.openstreetmap.org/way/683894931"
     },
     {
+      "id": "osm:node/14435219618",
+      "category": "tourism",
+      "subcategory": "jinja_tera",
+      "subcategories": [
+        "jinja_tera"
+      ],
+      "name": "貴船神社",
+      "lat": 40.7258084,
+      "lng": 140.3537229,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7034,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14435219618"
+    },
+    {
       "id": "osm:node/14425785977",
       "category": "tourism",
       "subcategory": "koen",
@@ -531,24 +549,6 @@
       "distanceM": 8192,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/10776078786"
-    },
-    {
-      "id": "osm:node/10776078782",
-      "category": "food",
-      "subcategory": "fastfood",
-      "subcategories": [
-        "fastfood"
-      ],
-      "name": "ミスタードーナツ",
-      "lat": 40.8037589,
-      "lng": 140.4163327,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 8207,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/10776078782"
     }
   ]
 }
