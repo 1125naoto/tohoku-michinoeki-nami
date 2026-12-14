@@ -3,7 +3,7 @@
   "lat": 37.766524,
   "lng": 140.58845,
   "radiusM": 10000,
-  "generatedAt": "2026-12-07T00:48:30Z",
+  "generatedAt": "2026-12-14T08:13:03Z",
   "pois": [
     {
       "id": "osm:node/14242979513",
@@ -58,6 +58,24 @@
       "distanceM": 2090,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/13703106515"
+    },
+    {
+      "id": "osm:node/14460654034",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "古城山",
+      "lat": 37.7834408,
+      "lng": 140.6008962,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 2176,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14460654034"
     },
     {
       "id": "osm:node/14231580406",
@@ -400,24 +418,6 @@
       "distanceM": 7372,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/1227376265"
-    },
-    {
-      "id": "osm:way/461166603",
-      "category": "tourism",
-      "subcategory": "jinja_tera",
-      "subcategories": [
-        "jinja_tera"
-      ],
-      "name": "伊達八幡宮",
-      "lat": 37.8112428,
-      "lng": 140.5255371,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7436,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/461166603"
     },
     {
       "id": "osm:node/5143106498",
