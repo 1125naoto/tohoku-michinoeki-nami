@@ -3,7 +3,7 @@
   "lat": 39.8799671,
   "lng": 141.0993785,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:37:54Z",
+  "generatedAt": "2026-12-20T21:24:11Z",
   "pois": [
     {
       "id": "osm:node/7890018162",
@@ -95,24 +95,6 @@
       "distanceM": 2554,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/10917577691"
-    },
-    {
-      "id": "osm:way/1527203448",
-      "category": "food",
-      "subcategory": "yakiniku",
-      "subcategories": [
-        "yakiniku"
-      ],
-      "name": "焼肉ハウスOK牧場",
-      "lat": 39.8577798,
-      "lng": 141.1091432,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 2604,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/1527203448"
     },
     {
       "id": "osm:way/556152501",
@@ -529,22 +511,40 @@
       "sourceUrl": "https://www.openstreetmap.org/node/5117518295"
     },
     {
-      "id": "osm:way/1565178523",
+      "id": "osm:way/593137784",
       "category": "tourism",
       "subcategory": "koen",
       "subcategories": [
         "koen"
       ],
-      "name": "いずみ巣子NT東公園",
-      "lat": 39.8125543,
-      "lng": 141.1163628,
+      "name": "いずみ巣子NTわんぱく広場",
+      "lat": 39.8115485,
+      "lng": 141.1146244,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 7635,
+      "distanceM": 7718,
       "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/way/1565178523"
+      "sourceUrl": "https://www.openstreetmap.org/way/593137784"
+    },
+    {
+      "id": "osm:way/973089042",
+      "category": "onsen",
+      "subcategory": "kyukei",
+      "subcategories": [
+        "kyukei"
+      ],
+      "name": null,
+      "lat": 39.8154028,
+      "lng": 141.1344282,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7778,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/way/973089042"
     }
   ]
 }

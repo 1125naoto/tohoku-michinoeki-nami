@@ -3,7 +3,7 @@
   "lat": 40.5547521,
   "lng": 140.5487947,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:32:36Z",
+  "generatedAt": "2026-12-20T21:20:00Z",
   "pois": [
     {
       "id": "osm:node/4710882326",
@@ -240,6 +240,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/4425317841"
     },
     {
+      "id": "osm:node/4239322404",
+      "category": "food",
+      "subcategory": "shokudo",
+      "subcategories": [
+        "shokudo"
+      ],
+      "name": "ほっかほっか亭",
+      "lat": 40.5961299,
+      "lng": 140.4967558,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 6363,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/4239322404"
+    },
+    {
       "id": "osm:node/4239347297",
       "category": "food",
       "subcategory": "shokudo",
@@ -265,13 +283,13 @@
         "food_other"
       ],
       "name": "とんかつ喜多八",
-      "lat": 40.596059,
-      "lng": 140.4944814,
+      "lat": 40.5959409,
+      "lng": 140.4942521,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 6491,
+      "distanceM": 6496,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4239287395"
     },
@@ -319,13 +337,13 @@
         "food_other"
       ],
       "name": "豪めん 弘前店",
-      "lat": 40.6002256,
-      "lng": 140.4981751,
+      "lat": 40.6002637,
+      "lng": 140.4981903,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 6621,
+      "distanceM": 6624,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4239679799"
     },
@@ -337,13 +355,13 @@
         "food_other"
       ],
       "name": "藤陣",
-      "lat": 40.6008907,
-      "lng": 140.4973131,
+      "lat": 40.600908,
+      "lng": 140.4974177,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 6725,
+      "distanceM": 6721,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4239683796"
     },
@@ -384,6 +402,24 @@
       "sourceUrl": "https://www.openstreetmap.org/node/4239700790"
     },
     {
+      "id": "osm:node/4239718489",
+      "category": "food",
+      "subcategory": "food_other",
+      "subcategories": [
+        "food_other"
+      ],
+      "name": "圭圭飯店",
+      "lat": 40.5988694,
+      "lng": 140.4907315,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 6936,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/4239718489"
+    },
+    {
       "id": "osm:node/4239712291",
       "category": "food",
       "subcategory": "sushi",
@@ -400,6 +436,24 @@
       "distanceM": 6955,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4239712291"
+    },
+    {
+      "id": "osm:node/4239699798",
+      "category": "food",
+      "subcategory": "fastfood",
+      "subcategories": [
+        "fastfood"
+      ],
+      "name": "ピザ・テン・フォー",
+      "lat": 40.5990545,
+      "lng": 140.4904527,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 6968,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/4239699798"
     },
     {
       "id": "osm:node/4239355089",
@@ -456,94 +510,40 @@
       "sourceUrl": "https://www.openstreetmap.org/node/4327593689"
     },
     {
-      "id": "osm:node/1512752136",
-      "category": "lodging",
-      "subcategory": "hotel",
-      "subcategories": [
-        "hotel"
-      ],
-      "name": "ホテルニューシティ弘前",
-      "lat": 40.5980627,
-      "lng": 140.484126,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7282,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/1512752136"
-    },
-    {
-      "id": "osm:node/4875718921",
+      "id": "osm:node/4239346523",
       "category": "food",
-      "subcategory": "cafe",
+      "subcategory": "shokudo",
       "subcategories": [
-        "cafe"
+        "shokudo"
       ],
-      "name": null,
-      "lat": 40.5989738,
-      "lng": 140.4851112,
+      "name": "ほっかほっか亭",
+      "lat": 40.5931591,
+      "lng": 140.4809709,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 7287,
+      "distanceM": 7145,
       "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/4875718921"
+      "sourceUrl": "https://www.openstreetmap.org/node/4239346523"
     },
     {
-      "id": "osm:node/4876890921",
+      "id": "osm:node/4239772989",
       "category": "food",
-      "subcategory": "cafe",
+      "subcategory": "yakiniku",
       "subcategories": [
-        "cafe"
+        "yakiniku"
       ],
-      "name": "ヴィ・ド・フランス",
-      "lat": 40.5989677,
-      "lng": 140.4850419,
+      "name": "焼肉とらや",
+      "lat": 40.5938173,
+      "lng": 140.4800023,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 7291,
+      "distanceM": 7254,
       "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/4876890921"
-    },
-    {
-      "id": "osm:node/5017127022",
-      "category": "food",
-      "subcategory": "food_other",
-      "subcategories": [
-        "food_other"
-      ],
-      "name": null,
-      "lat": 40.5969967,
-      "lng": 140.4825032,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7308,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/5017127022"
-    },
-    {
-      "id": "osm:node/1513929753",
-      "category": "tourism",
-      "subcategory": "tourism_other",
-      "subcategories": [
-        "tourism_other"
-      ],
-      "name": "りんごの風",
-      "lat": 40.5990606,
-      "lng": 140.4845998,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 7326,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/1513929753"
+      "sourceUrl": "https://www.openstreetmap.org/node/4239772989"
     }
   ]
 }
