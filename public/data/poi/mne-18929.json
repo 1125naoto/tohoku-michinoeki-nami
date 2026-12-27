@@ -3,7 +3,7 @@
   "lat": 39.6516145,
   "lng": 141.3535295,
   "radiusM": 10000,
-  "generatedAt": "2026-12-20T21:26:25Z",
+  "generatedAt": "2026-12-27T22:06:21Z",
   "pois": [
     {
       "id": "osm:node/4277720096",
@@ -30,7 +30,7 @@
       "subcategories": [
         "keishou"
       ],
-      "name": "兜明神獄",
+      "name": "兜明神岳",
       "lat": 39.6561295,
       "lng": 141.3698068,
       "address": null,

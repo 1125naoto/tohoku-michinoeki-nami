@@ -3,7 +3,7 @@
   "lat": 39.25363306,
   "lng": 141.7816824,
   "radiusM": 10000,
-  "generatedAt": "2026-12-07T00:15:27Z",
+  "generatedAt": "2026-12-27T22:10:12Z",
   "pois": [
     {
       "id": "osm:node/1682788573",
@@ -258,24 +258,6 @@
       "sourceUrl": "https://www.openstreetmap.org/node/1682773771"
     },
     {
-      "id": "osm:node/3259271861",
-      "category": "tourism",
-      "subcategory": "keishou",
-      "subcategories": [
-        "keishou"
-      ],
-      "name": "五葉山",
-      "lat": 39.2054424,
-      "lng": 141.7321268,
-      "address": null,
-      "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
-      "distanceM": 6851,
-      "source": "overpass",
-      "sourceUrl": "https://www.openstreetmap.org/node/3259271861"
-    },
-    {
       "id": "osm:node/1756211131",
       "category": "food",
       "subcategory": "sushi",
@@ -310,6 +292,24 @@
       "distanceM": 7005,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/1682642376"
+    },
+    {
+      "id": "osm:node/3259271861",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "五葉山",
+      "lat": 39.2039512,
+      "lng": 141.7291143,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 7143,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/3259271861"
     },
     {
       "id": "osm:node/1825893405",

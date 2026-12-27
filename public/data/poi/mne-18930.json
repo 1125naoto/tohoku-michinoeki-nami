@@ -3,7 +3,7 @@
   "lat": 40.277839528436125,
   "lng": 141.66553614551745,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:34:43Z",
+  "generatedAt": "2026-12-27T22:02:37Z",
   "pois": [
     {
       "id": "osm:way/695916640",
@@ -266,13 +266,13 @@
         "keishou"
       ],
       "name": "久慈平岳",
-      "lat": 40.3581851,
-      "lng": 141.6128937,
+      "lat": 40.3580495,
+      "lng": 141.6128141,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,
-      "distanceM": 9987,
+      "distanceM": 9976,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/5416622344"
     }

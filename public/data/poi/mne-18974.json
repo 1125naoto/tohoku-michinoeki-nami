@@ -3,7 +3,7 @@
   "lat": 40.1818401,
   "lng": 140.7852155,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:57:45Z",
+  "generatedAt": "2026-12-27T22:18:23Z",
   "pois": [
     {
       "id": "osm:way/757505252",
@@ -211,8 +211,8 @@
         "koen"
       ],
       "name": null,
-      "lat": 40.1897504,
-      "lng": 140.7884433,
+      "lat": 40.1897472,
+      "lng": 140.7884363,
       "address": null,
       "openingHoursRaw": null,
       "phone": null,

@@ -3,7 +3,7 @@
   "lat": 40.1509394,
   "lng": 141.5735177,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:35:58Z",
+  "generatedAt": "2026-12-27T22:03:16Z",
   "pois": [
     {
       "id": "osm:node/7293582630",
@@ -213,7 +213,7 @@
       "name": "平庭山荘",
       "lat": 40.0838389,
       "lng": 141.5067685,
-      "address": "国道281号",
+      "address": null,
       "openingHoursRaw": null,
       "phone": null,
       "website": null,

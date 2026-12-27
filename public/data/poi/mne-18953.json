@@ -3,7 +3,7 @@
   "lat": 39.6488825,
   "lng": 141.5891622,
   "radiusM": 10000,
-  "generatedAt": "2026-12-20T21:26:48Z",
+  "generatedAt": "2026-12-27T22:06:40Z",
   "pois": [
     {
       "id": "osm:node/4278223907",
@@ -184,6 +184,24 @@
       "distanceM": 9254,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/4279284287"
+    },
+    {
+      "id": "osm:node/14508935007",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "高桧山",
+      "lat": 39.5720456,
+      "lng": 141.5451933,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 9337,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14508935007"
     },
     {
       "id": "osm:way/428914714",

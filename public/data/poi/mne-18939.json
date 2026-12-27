@@ -3,7 +3,7 @@
   "lat": 39.3460524,
   "lng": 141.3513044,
   "radiusM": 10000,
-  "generatedAt": "2026-12-14T07:42:58Z",
+  "generatedAt": "2026-12-27T22:09:31Z",
   "pois": [
     {
       "id": "osm:way/239821089",
@@ -112,6 +112,42 @@
       "distanceM": 1879,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/way/1425248803"
+    },
+    {
+      "id": "osm:node/14509011948",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "砥森山 (北峰)",
+      "lat": 39.3163396,
+      "lng": 141.3446276,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 3353,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14509011948"
+    },
+    {
+      "id": "osm:node/14509011949",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "砥森山 (南峰)",
+      "lat": 39.3136243,
+      "lng": 141.3467472,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 3627,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14509011949"
     },
     {
       "id": "osm:way/1425218870",
@@ -402,6 +438,24 @@
       "sourceUrl": "https://www.openstreetmap.org/way/626874492"
     },
     {
+      "id": "osm:node/14508996704",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "大垂水",
+      "lat": 39.354392,
+      "lng": 141.4544559,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 8918,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14508996704"
+    },
+    {
       "id": "osm:node/13097887177",
       "category": "tourism",
       "subcategory": "jinja_tera",
@@ -436,6 +490,24 @@
       "distanceM": 9146,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/3365892192"
+    },
+    {
+      "id": "osm:node/14508975980",
+      "category": "tourism",
+      "subcategory": "keishou",
+      "subcategories": [
+        "keishou"
+      ],
+      "name": "石上山",
+      "lat": 39.3740995,
+      "lng": 141.456419,
+      "address": null,
+      "openingHoursRaw": null,
+      "phone": null,
+      "website": null,
+      "distanceM": 9560,
+      "source": "overpass",
+      "sourceUrl": "https://www.openstreetmap.org/node/14508975980"
     },
     {
       "id": "osm:node/13097737140",

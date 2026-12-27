@@ -3,7 +3,7 @@
   "lat": 37.2500062,
   "lng": 140.9976258,
   "radiusM": 10000,
-  "generatedAt": "2026-12-20T22:05:27Z",
+  "generatedAt": "2026-12-27T22:34:09Z",
   "pois": [
     {
       "id": "osm:node/6439914032",
@@ -339,10 +339,10 @@
       "name": "ホテル双葉邸",
       "lat": 37.2375089,
       "lng": 141.0001378,
-      "address": "広野町国道6号45-32",
+      "address": "福島県広野町32",
       "openingHoursRaw": null,
-      "phone": null,
-      "website": null,
+      "phone": "+81-240-23-6810",
+      "website": "https://www.futabatei.me/",
       "distanceM": 1407,
       "source": "overpass",
       "sourceUrl": "https://www.openstreetmap.org/node/3896101742"

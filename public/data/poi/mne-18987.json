@@ -3,7 +3,7 @@
   "lat": 39.4428837,
   "lng": 140.0901559,
   "radiusM": 10000,
-  "generatedAt": "2026-12-20T21:43:33Z",
+  "generatedAt": "2026-12-27T22:21:15Z",
   "pois": [
     {
       "id": "osm:node/741038484",
@@ -69,7 +69,7 @@
       "name": "本荘郷土資料館",
       "lat": 39.3984459,
       "lng": 140.0490404,
-      "address": "由利本荘市石脇弁慶川５",
+      "address": "秋田県由利本荘市",
       "openingHoursRaw": "Tu-Su 09:00-17:00",
       "phone": null,
       "website": null,

@@ -3,7 +3,7 @@
   "lat": 41.2538342,
   "lng": 140.3467912,
   "radiusM": 10000,
-  "generatedAt": "2026-12-06T23:59:04Z",
+  "generatedAt": "2026-12-27T21:56:30Z",
   "pois": [
     {
       "id": "osm:node/8357401259",
@@ -141,7 +141,7 @@
       "name": "ホテル竜飛",
       "lat": 41.2571631,
       "lng": 140.3478393,
-      "address": "東津軽郡外ヶ浜町字三厩龍浜54-274",
+      "address": "青森県外ヶ浜町274",
       "openingHoursRaw": null,
       "phone": "+81 174 38 2011",
       "website": null,
